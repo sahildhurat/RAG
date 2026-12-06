@@ -1,6 +1,6 @@
 Source: https://groww.in/mutual-funds/uti-nifty-500-value-50-index-fund-direct-growth
 Total Chunks: 20
-Last Updated: 2026-12-05
+Last Updated: 2026-12-06
 ================================================================================
 
 --- Chunk 1 ---
@@ -19,7 +19,7 @@ Equity1.79%NMDC Ltd Materials Equity1.72%The Federal Bank Ltd Financial Equity1.
 Ltd Financial Equity0.74%Adani Wilmar Ltd Consumer Staples Equity0.73%Reliance Power Ltd Energy & Utilities Equity0.72%Tata Chemicals Ltd Materials Equity0.70%Zee Entertainment Enterprises Ltd Consumer Discretionary Equity0.65%CESC Ltd Energy & Utilities Equity0.60%NCC Ltd Industrials Equity0.53%Cholamandalam Financial Holdings Ltd Financial Equity0.53%Jaiprakash Power Ventures Ltd Energy & Utilities Equity0.50%Bank of Maharashtra Financial Equity0.44%Bandhan Bank Ltd Financial Equity0.41%Chambal Fertilisers & Chemicals Ltd Materials Equity0.40%Indraprastha Gas Ltd Energy & Utilities Equity0.35%Castrol India Ltd Materials Equity0.33%RBL Bank Ltd Financial Equity0.21%Net Current Assets Unspecified Net Current Assets0.01%See All Minimum investments Min
 
 --- Chunk 6 ---
-. for 1st investment₹100Min. for 2nd investment₹1Min. for SIP₹25Understand terms Annualised returns Average of the yearly returns of a mutual fund over a given period.Absolute returns The total return of a mutual fund over a given period.Returns and rankings Annualised returns Absolute returns Name6M1Y3YAll Fund returns-6.3%+4.8%+14.9%+24.0%Category average (Equity Value Oriented)+2.6%+2.2%+13.7%+15.4%Rank (Equity Value Oriented)--104--Understand terms Expense ratio A fee payable to a mutual fund house for managing your mutual fund investments. It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.Tax A percentage of your capital gains payable to the government upon exiting your mutual fund investments
+. for 1st investment₹100Min. for 2nd investment₹1Min. for SIP₹25Understand terms Annualised returns Average of the yearly returns of a mutual fund over a given period.Absolute returns The total return of a mutual fund over a given period.Returns and rankings Annualised returns Absolute returns Name6M1Y3YAll Fund returns-6.3%+4.8%+14.9%+24.0%Category average (Equity Value Oriented)+4.7%+3.2%+12.0%+15.4%Rank (Equity Value Oriented)--104--Understand terms Expense ratio A fee payable to a mutual fund house for managing your mutual fund investments. It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.Tax A percentage of your capital gains payable to the government upon exiting your mutual fund investments
 
 --- Chunk 7 ---
 . Taxation is categorized as long-term capital gains (LTCG) and short-term capital gains (STCG) depending on your holding period and the type of fund.Exit load A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.Stamp duty A form of tax payable for the purchase or sale of an asset or security.Exit Load26 Apr 2023--Exit load, stamp duty and tax Exit load Nil Stamp duty on investment: 0.005% (from July 1st, 2020)from July 1st 2020Tax implication If you redeem within one year, returns are taxed at 20%
